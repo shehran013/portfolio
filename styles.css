@@ -1091,19 +1091,71 @@ body {
   .hero, .proto-card {
     grid-template-columns: 1fr;
   }
+  .capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .process-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 680px) {
+  .container {
+    padding: 0 16px;
+  }
   .main-nav {
     display: none;
   }
-  .work-grid, .capabilities-grid, .process-grid {
-    grid-template-columns: 1fr;
-  }
   .header-inner {
     padding: 8px 14px;
+  }
+  .hero {
+    padding-top: 36px;
+    padding-bottom: 44px;
+    gap: 28px;
+  }
+  .hero-ctas .btn-lg,
+  .contact-actions .btn-lg {
+    width: 100%;
+  }
+  .section {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+  .filter-tabs {
+    width: 100%;
+    border-radius: var(--radius-md);
+    justify-content: flex-start;
+  }
+  .filter-tab {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  .work-grid, .capabilities-grid, .process-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .work-card, .cap-card {
+    padding: 20px;
+  }
+  .contact-banner {
+    padding: 36px 20px;
+  }
+  .modal-box {
+    padding: 20px;
+  }
+  .modal-pdf-wrap iframe {
+    height: 45vh;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-name {
+    font-size: 1.05rem;
+  }
+  .header-actions .btn-primary,
+  .header-actions .btn-ghost {
+    padding: 6px 12px;
+    font-size: 0.8rem;
   }
 }
