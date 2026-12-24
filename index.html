@@ -77,16 +77,14 @@
         <div class="reel-card">
           <div class="reel-header">
             <span class="mono-tag">SHOWREEL · 2026</span>
-            <span class="mono-tag">00:24 SEC</span>
+            <span class="mono-tag">00:15 LOOP</span>
           </div>
-          <div class="reel-visual" role="img" aria-label="Studio Showreel Preview">
-            <div class="reel-grid-lines" aria-hidden="true"></div>
-            <div class="reel-centerpiece">
-              <span class="reel-badge">VISUALS IN MOTION</span>
-              <p class="reel-quote">Design that feels human.<br />Edits that hold attention.</p>
+          <div class="reel-visual" role="img" aria-label="SA Studio Showreel Preview">
+            <video src="./video/sa-reel.mp4" autoplay loop muted playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></video>
+            <div class="reel-centerpiece" style="position:relative;z-index:2;margin-top:auto;">
               <button type="button" class="play-reel-btn" data-modal-open="reelModal" aria-label="Open Showreel Preview">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <span>Play Studio Reel</span>
+                <span>Expand Studio Reel</span>
               </button>
             </div>
           </div>
@@ -433,9 +431,9 @@
         <span class="mono-tag">SHOWREEL · 2026</span>
         <button type="button" class="modal-close" data-modal-close aria-label="Close showreel modal">✕</button>
       </div>
-      <h3 class="modal-title" id="reelTitle">Studio Motion &amp; Design Reel</h3>
-      <div class="reel-placeholder">
-        <p>Embed your MP4 or YouTube showreel link here.</p>
+      <h3 class="modal-title" id="reelTitle">SA — Studio Motion &amp; Design Reel</h3>
+      <div class="modal-video-wrap">
+        <video src="./video/sa-reel.mp4" controls autoplay loop playsinline style="width:100%;height:100%;object-fit:contain;"></video>
       </div>
     </div>
   </div>
