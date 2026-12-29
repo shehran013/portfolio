@@ -181,6 +181,13 @@ document.addEventListener('DOMContentLoaded', () => {
       youtubeId: 'E6mXQRxgBjs',
       body: 'Clean 16:9 narrative edit with crisp audio leveling, engaging B-roll pacing, and visual polish.',
       tags: ['Premiere Pro', '16:9 YouTube']
+    },
+    p15: {
+      eyebrow: '12 · VIDEO EDITING · 9:16 SHORT',
+      title: 'High-Retention Vertical Short #03',
+      youtubeId: 'rQ5_ohFHXY8',
+      body: 'Snappy 9:16 vertical reel edit with kinetic captions, crisp pacing, and strong hook retention.',
+      tags: ['Premiere Pro', '9:16 Reel']
     }
   };
 
