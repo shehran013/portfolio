@@ -174,6 +174,13 @@ document.addEventListener('DOMContentLoaded', () => {
       imageSrc: './design/Standee_3x6%20FT%20BLUE%20BACK%20GROUND1.jpg',
       body: 'Large-format 3×6ft standee layout on a deep blue background for event and booth branding.',
       tags: ['Large Format', 'Print Ready']
+    },
+    p14: {
+      eyebrow: '11 · VIDEO EDITING · 16:9 YOUTUBE',
+      title: 'YouTube Feature Edit #06',
+      youtubeId: 'E6mXQRxgBjs',
+      body: 'Clean 16:9 narrative edit with crisp audio leveling, engaging B-roll pacing, and visual polish.',
+      tags: ['Premiere Pro', '16:9 YouTube']
     }
   };
 
