@@ -812,8 +812,8 @@ body {
 
 .video-thumb {
   position: relative;
+  display: block;
   height: auto;
-  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #181615;
 }
@@ -821,14 +821,13 @@ body {
 .video-thumb img,
 .graphic-thumb img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
   display: block;
 }
 
 .graphic-thumb {
+  display: block;
   height: auto;
-  aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--bg-surface);
 }
